@@ -1,0 +1,9 @@
+id,name,sort_order,description
+north-atlantic,North Atlantic,1,"The world's densest transatlantic shipping corridor, spanning iceberg lanes off Newfoundland, Irish Sea approaches, and deep abyssal plains holding RMS Titanic, RMS Lusitania, and Bismarck."
+south-atlantic,South Atlantic,2,"Remote subtropical basins, Falklands battlegrounds, and Río de la Plata estuaries hosting deep WWII commerce raiders, treasure wrecks, and long-range convoy losses."
+pacific,Pacific Ocean,3,"Vast oceanic trenches, Coral Sea and Midway battlefields, Chuuk Lagoon anchorages, and volcanic reef passes holding history's deepest confirmed shipwrecks."
+indian-ocean,Indian Ocean,4,"Monsoon spice-route straits, Malacca shoals, Western Australian reefs, and cyclone corridors spanning Batavia, Flor de la Mar, HMAS Sydney, and SS Yongala."
+mediterranean-black,Mediterranean & Black Sea,5,"Cradle of ancient maritime trade where low-tide swells, bronze-age reefs, and anoxic waters preserve Uluburun, Antikythera, Kyrenia, SS Thistlegorm, and MV Armenia."
+north-baltic,North & Baltic Seas,6,"Brackish, low-oxygen Baltic seabeds devoid of shipworm and storm-lashed North Sea approaches preserving Vasa, Mary Rose, MS Estonia, and the scuttled Scapa Flow fleet."
+polar-waters,Polar Waters,7,"Pack-ice traps of the Weddell Sea, Northwest Passage, and Barents Sea where extreme cold preserved Shackleton's Endurance, Franklin's HMS Erebus and HMS Terror, and Arctic convoy wrecks."
+great-lakes-rivers,Great Lakes & Rivers,8,"Cold, freshwater inland seas and major river corridors—especially Lake Superior and Lake Michigan—preserving riveted freighters and historic warships like SS Edmund Fitzgerald and SS Sultana."

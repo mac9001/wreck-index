@@ -1,0 +1,7 @@
+id,name,sort_order,description
+ancient-classical,Ancient & Classical,1,"Late Bronze Age through Classical Mediterranean and early Indian Ocean trade vessels dating prior to 500 CE."
+medieval-viking,Medieval & Viking,2,"Early medieval merchant dhows and clinker-built Norse longships and blockships spanning 500 to 1500 CE."
+age-of-sail,Age of Sail,3,"Tudor warships, Spanish treasure galleons, Dutch East Indiamen, pirate flagships, and Royal Navy sail-of-the-line vessels from 1500 to 1850."
+steam-industrial,Steam & Industrial,4,"Early ironclads, wooden paddlewheelers, polar exploration vessels, and steel passenger liners of the 1851–1913 steam era."
+world-wars,World Wars (1914–1945),5,"Ships lost during World War I, the interwar decades, and World War II across the Atlantic, Pacific, Mediterranean, Arctic, and Indian Ocean theaters."
+modern-era,Modern Era (1946–Present),6,"Postwar liners, Great Lakes bulk carriers, Cold War nuclear submarines, passenger ferries, and contemporary cruise ship casualties."

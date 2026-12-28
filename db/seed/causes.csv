@@ -1,0 +1,8 @@
+id,name,sort_order,description
+torpedo-combat,Torpedo & Combat,1,"Vessels sunk directly by submarine torpedoes, naval gunfire, aerial bombs, kamikaze strikes, sea mines, or hostile boarding actions during armed conflict."
+storm-weather,Storm & Weather,2,"Ships overwhelmed by hurricanes, cyclones, nor'easters, rogue waves, or November Great Lakes gales—driving modern load-line and weather-routing rules."
+iceberg-collision,Iceberg & Collision,3,"Losses caused by striking glacial icebergs in shipping lanes or colliding with other steel vessels in fog, darkness, or congested straits."
+reef-grounding,Reef & Grounding,4,"Ships torn open on uncharted coral atolls, rocky shoals, or coastal headlands due to navigational errors, strong currents, or poor visibility."
+explosion-fire,Explosion & Fire,5,"Catastrophic boiler ruptures, magazine detonations, ammunition cargo fires, or onboard fuel blazes causing rapid abandonment and loss."
+structural-foundering,Structural & Foundering,6,"Vessels lost to hull-stress fracture, crushing pack ice, bow-visor failure, stability capsizing, flooding valve failure, or catastrophic crush-depth implosion."
+scuttled,Scuttled,7,"Ships deliberately sunk by their own crews to avoid capture, clear blockaded channels, establish historic harbor barriers, or create artificial reefs."
