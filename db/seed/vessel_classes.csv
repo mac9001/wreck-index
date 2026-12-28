@@ -1,0 +1,10 @@
+id,name,sort_order,description
+ocean-liner,Ocean Liner,1,"Scheduled transatlantic and passenger liners engineered for speed, luxury, and troop transport—including RMS Titanic, Lusitania, Britannic, Andrea Doria, and MV Wilhelm Gustloff."
+battleship-cruiser,Battleship & Cruiser,2,"Heavily armored steel capital ships, battlecruisers, and heavy cruisers lost in decisive surface duels, air attacks, and harbor raids from Pearl Harbor to the Denmark Strait."
+destroyer-escort,Destroyer & Escort,3,"Fast, lightly armored fleet destroyers, destroyer escorts, and sloops famed for heroic surface stands and resting in some of the deepest trenches ever surveyed."
+submarine,Submarine,4,"Military diesel and nuclear-powered submarines lost during wartime patrols, Cold War tragedies, and catastrophic sea-trial implosions from CSS Hunley to K-141 Kursk."
+aircraft-carrier,Aircraft Carrier,5,"Fleet and light carriers lost during pivotal Pacific and Indian Ocean naval aviation battles including Midway, Coral Sea, Santa Cruz, and Ceylon."
+merchant-freighter,Merchant & Freighter,6,"Cargo steamers, bulk iron-ore carriers, tankers, and Ro-Ro passenger ferries whose losses reshaped maritime stability law, storm forecasting, and rescue radio standards."
+age-of-sail-galleon,Age of Sail & Galleon,7,"Timber-hulled warships, Spanish treasure galleons, East Indiamen, and pirate flagships carrying silver, porcelain, bronze cannon, and early global trade goods."
+ancient-classical,Ancient & Classical,8,"Bronze Age, Hellenistic, Roman, Tang Dynasty, and Viking timber vessels illuminating ancient metallurgy, celestial calculators, and early long-distance sea lanes."
+polar-exploration,Polar Exploration,9,"Ice-strengthened wooden and steel expedition ships purpose-built to penetrate Antarctic pack ice and chart the Arctic Northwest Passage."

@@ -1,0 +1,6 @@
+id,name,sort_order,description
+located-deep-sea,Located Deep-Sea,1,"Confirmed wreckage lying below recreational diving limits, imaged by sonar, ROVs, AUVs, or crewed submersibles in bathyal and abyssal zones."
+diveable-wreck,Diveable Wreck,2,"Accessible shallow or technical scuba wreck sites lying roughly within 5–130 m depth, drawing maritime archaeologists and wreck divers worldwide."
+raised-museum,Raised or Salvaged,3,"Hulls wholly or substantially lifted from the seabed for museum conservation, forensic investigation, or post-casualty dismantling and scrapping."
+protected-grave,Protected War Grave,4,"Legally designated sovereign war graves, UNESCO underwater heritage zones, or national marine sanctuaries restricting disturbance and salvage."
+location-approximate,Location Approximate,5,"Historically documented losses whose exact resting coordinates remain unconfirmed or lie within a wide search sector awaiting full sonar identification."
